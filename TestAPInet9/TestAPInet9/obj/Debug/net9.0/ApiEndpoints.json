@@ -1,0 +1,74 @@
+[
+  {
+    "ContainingType": "TestAPInet9.Controllers.GetCompanyController",
+    "Method": "GetCompanies",
+    "RelativePath": "GetCompany",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestAPInet9.Controllers.GetCompanyController",
+    "Method": "GetCompany",
+    "RelativePath": "GetCompany/{CompanyID}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CompanyID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "TestAPInet9.Entity.Company",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "TestAPInet9.Controllers.GetTravellersController",
+    "Method": "GetTravellers",
+    "RelativePath": "GetTravellers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestAPInet9.Controllers.GetTravellersController",
+    "Method": "GetTraveller",
+    "RelativePath": "GetTravellers/{TravellerID}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "TravellerID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "TestAPInet9.Models.TravellerDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

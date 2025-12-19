@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\profiles\\travellerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\profiles\\travellerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\models\\travellerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\models\\travellerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\models\\companydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\models\\companydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\entity\\traveller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\entity\\traveller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\entity\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\entity\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\dbcontexts\\travellercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\dbcontexts\\travellercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\controllers\\gettravellerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\controllers\\gettravellerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\controllers\\getcompanycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\controllers\\getcompanycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\testapinet9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\testapinet9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|c:\\users\\admintruong\\desktop\\dev\\testingbasicapi\\testapinet9\\testapinet9\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3A1FC92-8ED7-4943-8648-A9229902FD2C}|TestAPInet9\\TestAPInet9.csproj|solutionrelative:testapinet9\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TravellerProfile.cs",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Profiles\\TravellerProfile.cs",
+              "RelativeDocumentMoniker": "TestAPInet9\\Profiles\\TravellerProfile.cs",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Profiles\\TravellerProfile.cs",
+              "RelativeToolTip": "TestAPInet9\\Profiles\\TravellerProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:57:37.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TravellerContext.cs",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\DbContexts\\TravellerContext.cs",
+              "RelativeDocumentMoniker": "TestAPInet9\\DbContexts\\TravellerContext.cs",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\DbContexts\\TravellerContext.cs",
+              "RelativeToolTip": "TestAPInet9\\DbContexts\\TravellerContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T13:50:39.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Company.cs",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Entity\\Company.cs",
+              "RelativeDocumentMoniker": "TestAPInet9\\Entity\\Company.cs",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Entity\\Company.cs",
+              "RelativeToolTip": "TestAPInet9\\Entity\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:08:17.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Traveller.cs",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Entity\\Traveller.cs",
+              "RelativeDocumentMoniker": "TestAPInet9\\Entity\\Traveller.cs",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Entity\\Traveller.cs",
+              "RelativeToolTip": "TestAPInet9\\Entity\\Traveller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T13:51:36.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CompanyDto.cs",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Models\\CompanyDto.cs",
+              "RelativeDocumentMoniker": "TestAPInet9\\Models\\CompanyDto.cs",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Models\\CompanyDto.cs",
+              "RelativeToolTip": "TestAPInet9\\Models\\CompanyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T16:04:51.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TravellerDto.cs",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Models\\TravellerDto.cs",
+              "RelativeDocumentMoniker": "TestAPInet9\\Models\\TravellerDto.cs",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Models\\TravellerDto.cs",
+              "RelativeToolTip": "TestAPInet9\\Models\\TravellerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T14:05:40.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "TestAPInet9\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\appsettings.Development.json",
+              "RelativeToolTip": "TestAPInet9\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T13:54:44.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Program.cs",
+              "RelativeDocumentMoniker": "TestAPInet9\\Program.cs",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Program.cs",
+              "RelativeToolTip": "TestAPInet9\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T13:48:14.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetTravellersController.cs",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Controllers\\GetTravellersController.cs",
+              "RelativeDocumentMoniker": "TestAPInet9\\Controllers\\GetTravellersController.cs",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Controllers\\GetTravellersController.cs",
+              "RelativeToolTip": "TestAPInet9\\Controllers\\GetTravellersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T14:06:25.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetCompanyController.cs",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Controllers\\GetCompanyController.cs",
+              "RelativeDocumentMoniker": "TestAPInet9\\Controllers\\GetCompanyController.cs",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Controllers\\GetCompanyController.cs",
+              "RelativeToolTip": "TestAPInet9\\Controllers\\GetCompanyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:02:30.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TestAPInet9",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\TestAPInet9.csproj",
+              "RelativeDocumentMoniker": "TestAPInet9\\TestAPInet9.csproj",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\TestAPInet9.csproj",
+              "RelativeToolTip": "TestAPInet9\\TestAPInet9.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T13:48:39.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\appsettings.json",
+              "RelativeDocumentMoniker": "TestAPInet9\\appsettings.json",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\appsettings.json",
+              "RelativeToolTip": "TestAPInet9\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T13:52:52.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TestAPInet9\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\AdminTruong\\Desktop\\Dev\\TestingBasicApi\\TestAPInet9\\TestAPInet9\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TestAPInet9\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T13:55:17.619Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
